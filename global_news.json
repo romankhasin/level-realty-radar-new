@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-19T13:59:59+03:00",
+  "updated_at": "2026-12-20T14:03:51+03:00",
   "stats": {
     "sources_ok": 10,
     "sources_warning": 10,
     "sources_failed": 0
   },
   "source_status": {
+    "Luxury Daily": "ok · 6",
     "Jing Daily": "warning · 0",
     "Mansion Global": "warning · 0",
     "McKinsey Insights": "warning · 0",
-    "Wallpaper": "ok · 3",
+    "Dezeen": "ok · 4",
     "Robb Report": "ok · 1",
     "Deloitte Insights": "warning · 0",
-    "Think with Google": "warning · 0",
-    "PwC Research": "warning · 0",
+    "Adweek": "ok · 2",
     "Propmodo": "ok · 9",
-    "Dezeen": "ok · 4",
-    "HubSpot Marketing": "ok · 13",
+    "PwC Research": "warning · 0",
+    "Wallpaper": "ok · 2",
+    "Think with Google": "warning · 0",
+    "ArchDaily": "ok · 6",
     "CREtech": "warning · 0",
     "PlaceTech": "warning · 0",
-    "Campaign": "warning · 0",
-    "The Trade Desk": "warning · 0",
-    "Luxury Daily": "ok · 6",
-    "ArchDaily": "ok · 6",
     "MarTech": "ok · 2",
-    "Adweek": "ok · 2",
+    "The Trade Desk": "warning · 0",
+    "Campaign": "warning · 0",
+    "HubSpot Marketing": "ok · 13",
     "IAB": "ok · 8"
   },
   "items": [
@@ -78,6 +78,32 @@
         "Выделить механику клубности, персонального сервиса или ограниченного доступа.",
         "Адаптировать подход для премиальных проектов и CRM-коммуникаций Level.",
         "Проверить формат закрытого события, партнёрства или concierge-сервиса."
+      ]
+    },
+    {
+      "id": "ba0e4d55578119cf",
+      "date": "2026-12-19",
+      "source": "ArchDaily",
+      "source_tier": 2,
+      "title": "Whiteleaf Office / ARK-architecture",
+      "summary": "The first visit to the site suggested a clear idea: to make the office floors an extension of the lake. White Leaf conceives the workplace as a sheltered Mediterranean terrace, with the landscape as its primary horizon. The Lake of Tunis is not merely a view from the building, but a constant, living presence in direct relation with the interior. A continuous floor-to-ceiling glazed façade, extending across the full width of each office floor, opens the spaces to the water, whose light and atmosphere shift throughout the day.",
+      "title_original": "Whiteleaf Office / ARK-architecture",
+      "summary_original": "The first visit to the site suggested a clear idea: to make the office floors an extension of the lake. White Leaf conceives the workplace as a sheltered Mediterranean terrace, with the landscape as its primary horizon. The Lake of Tunis is not merely a view from the building, but a constant, living presence in direct relation with the interior. A continuous floor-to-ceiling glazed façade, extending across the full width of each office floor, opens the spaces to the water, whose light and atmosphere shift throughout the day.",
+      "title_ru": "Whiteleaf Office / ARK-architecture",
+      "summary_ru": "The first visit to the site suggested a clear idea: to make the office floors an extension of the lake. White Leaf conceives the workplace as a sheltered Mediterranean terrace, with the landscape as its primary horizon. The Lake of Tunis is not merely a view from the building, but a constant, living presence in direct relation with the interior. A continuous floor-to-ceiling glazed façade, extending across the full width of each office floor, opens the spaces to the water, whose light and atmosphere shift throughout the day.",
+      "translation_provider": "Google Translate",
+      "url": "https://www.archdaily.com/1190570/whiteleaf-office-ark-architecture",
+      "category": "Developers",
+      "region": "Global",
+      "relevance_score": 26,
+      "relevance_label": "Низкая",
+      "potential": 2,
+      "signal_type": "Девелоперский кейс",
+      "level_value": "Материал показывает зарубежный подход к продукту, брендингу, продажам или презентации девелоперского проекта.",
+      "level_applications": [
+        "Сравнить позиционирование и презентацию продукта с проектами Level.",
+        "Проверить применимость формата шоурума, контента или клиентского маршрута.",
+        "Использовать находку при разработке концепции следующей кампании."
       ]
     },
     {
@@ -13000,32 +13026,6 @@
         "Выделить механику без привязки к зарубежному рынку.",
         "Определить подходящий проект, аудиторию и этап воронки.",
         "Собрать быстрый прототип и заранее определить KPI."
-      ]
-    },
-    {
-      "id": "aa392c5c6940b582",
-      "date": "2026-10-22",
-      "source": "ArchDaily",
-      "source_tier": 2,
-      "title": "Casa LDM / HILADA Arquitectos",
-      "summary": "Casa LDM is located on the outskirts of Palmira , Valle del Cauca, within the Lagos de Maracaibo residential development. The site combines elevated topography, open views toward the Valle del Cauca and the Central Mountain Range, and an L-shaped lake that partially surrounds the house. Rather than simply occupying the site, the project establishes a precise relationship with its geography by opening toward the distant landscape, incorporating vegetation, controlling solar exposure, and organizing its main spaces around the courtyard and outward views.",
-      "title_original": "Casa LDM / HILADA Arquitectos",
-      "summary_original": "Casa LDM is located on the outskirts of Palmira , Valle del Cauca, within the Lagos de Maracaibo residential development. The site combines elevated topography, open views toward the Valle del Cauca and the Central Mountain Range, and an L-shaped lake that partially surrounds the house. Rather than simply occupying the site, the project establishes a precise relationship with its geography by opening toward the distant landscape, incorporating vegetation, controlling solar exposure, and organizing its main spaces around the courtyard and outward views.",
-      "title_ru": "Casa LDM / HILADA Arquitectos",
-      "summary_ru": "Casa LDM is located on the outskirts of Palmira , Valle del Cauca, within the Lagos de Maracaibo residential development. The site combines elevated topography, open views toward the Valle del Cauca and the Central Mountain Range, and an L-shaped lake that partially surrounds the house. Rather than simply occupying the site, the project establishes a precise relationship with its geography by opening toward the distant landscape, incorporating vegetation, controlling solar exposure, and organizing its main spaces around the courtyard and outward views.",
-      "translation_provider": "Google Translate",
-      "url": "https://www.archdaily.com/1187249/casa-ldm",
-      "category": "Developers",
-      "region": "Global",
-      "relevance_score": 26,
-      "relevance_label": "Низкая",
-      "potential": 2,
-      "signal_type": "Девелоперский кейс",
-      "level_value": "Материал показывает зарубежный подход к продукту, брендингу, продажам или презентации девелоперского проекта.",
-      "level_applications": [
-        "Сравнить позиционирование и презентацию продукта с проектами Level.",
-        "Проверить применимость формата шоурума, контента или клиентского маршрута.",
-        "Использовать находку при разработке концепции следующей кампании."
       ]
     }
   ]
