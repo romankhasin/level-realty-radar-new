@@ -1,14 +1,14 @@
 {
-  "last_update": "2026-12-30T16:04:51+03:00",
+  "last_update": "2026-12-31T16:25:03+03:00",
   "timezone": "Europe/Moscow",
   "trigger": "schedule",
   "trigger_label": "Автоматически по расписанию",
-  "run_number": "184",
-  "run_id": "52754991689",
+  "run_number": "185",
+  "run_id": "52971872849",
   "branch": "main",
   "health": "warning",
   "russian": {
-    "items": 754,
+    "items": 755,
     "sources": 19,
     "sources_ok": 11,
     "sources_warning": 39,
@@ -22,7 +22,7 @@
     "sources_failed": 0
   },
   "totals": {
-    "items": 1254,
+    "items": 1255,
     "sources": 29,
     "warnings": 51,
     "errors": 0
